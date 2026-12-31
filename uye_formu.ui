@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>UyeFormu</class>
+ <widget class="QDialog" name="UyeFormu">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>300</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Yeni Üye</string>
+  </property>
+  <layout class="QVBoxLayout" name="anaDuzen">
+   <item>
+    <layout class="QFormLayout" name="formDuzeni">
+     <item row="0" column="0">
+      <widget class="QLabel" name="ad_etiketi">
+       <property name="text">
+        <string>Ad Soyad:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QLineEdit" name="ad_kutusu"/>
+     </item>
+     <item row="1" column="0">
+      <widget class="QLabel" name="telefon_etiketi">
+       <property name="text">
+        <string>Telefon:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QLineEdit" name="telefon_kutusu">
+       <property name="placeholderText">
+        <string>05XXXXXXXXX</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="0">
+      <widget class="QLabel" name="paket_etiketi">
+       <property name="text">
+        <string>Paket:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QComboBox" name="paket_kutusu"/>
+     </item>
+     <item row="3" column="0">
+      <widget class="QLabel" name="tarih_etiketi">
+       <property name="text">
+        <string>Başlangıç Tarihi:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="1">
+      <widget class="QDateEdit" name="tarih_kutusu">
+       <property name="displayFormat">
+        <string>dd.MM.yyyy</string>
+       </property>
+       <property name="calendarPopup">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="0">
+      <widget class="QLabel" name="kullanici_etiketi">
+       <property name="text">
+        <string>Kullanıcı Adı:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="1">
+      <widget class="QLineEdit" name="kullanici_kutusu"/>
+     </item>
+     <item row="5" column="0">
+      <widget class="QLabel" name="sifre_etiketi">
+       <property name="text">
+        <string>Şifre:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="5" column="1">
+      <widget class="QLineEdit" name="sifre_kutusu">
+       <property name="echoMode">
+        <enum>QLineEdit::Password</enum>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QLabel" name="hata_etiketi">
+     <property name="styleSheet">
+      <string notr="true">color: red;</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="butonDuzeni">
+     <item>
+      <spacer name="bosluk">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="iptal_dugmesi">
+       <property name="text">
+        <string>İptal</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="kaydet_dugmesi">
+       <property name="text">
+        <string>Kaydet</string>
+       </property>
+       <property name="default">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

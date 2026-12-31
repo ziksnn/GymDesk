@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+ <class>ProgramEkrani</class>
+ <widget class="QDialog" name="ProgramEkrani">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>680</width>
+    <height>520</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>GymDesk - Antrenman Programı</string>
+  </property>
+  <layout class="QVBoxLayout" name="anaDuzen">
+   <item>
+    <widget class="QLabel" name="baslik_etiketi">
+     <property name="styleSheet">
+      <string notr="true">font-size: 20px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>YAZILAN PROGRAM:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="bilgi_etiketi">
+     <property name="text">
+      <string />
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="secimDuzen">
+     <item>
+      <widget class="QLabel" name="gun_etiketi">
+       <property name="text">
+        <string>Gün:</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QComboBox" name="gun_kutusu" />
+     </item>
+     <item>
+      <widget class="QLabel" name="bolge_etiketi">
+       <property name="text">
+        <string>Bölge:</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QComboBox" name="bolge_kutusu" />
+     </item>
+     <item>
+      <widget class="QLabel" name="hareket_etiketi">
+       <property name="text">
+        <string>Hareket:</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QComboBox" name="hareket_kutusu">
+       <property name="minimumSize">
+        <size>
+         <width>170</width>
+         <height>0</height>
+        </size>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="set_etiketi">
+       <property name="text">
+        <string>Set:</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QSpinBox" name="set_kutusu">
+       <property name="minimum">
+        <number>1</number>
+       </property>
+       <property name="maximum">
+        <number>20</number>
+       </property>
+       <property name="value">
+        <number>4</number>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="tekrar_etiketi">
+       <property name="text">
+        <string>Tekrar:</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QSpinBox" name="tekrar_kutusu">
+       <property name="minimum">
+        <number>1</number>
+       </property>
+       <property name="maximum">
+        <number>100</number>
+       </property>
+       <property name="value">
+        <number>12</number>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="ekle_dugmesi">
+       <property name="text">
+        <string>Ekle</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QLabel" name="kaynak_etiketi">
+     <property name="styleSheet">
+      <string notr="true">color: gray;</string>
+     </property>
+     <property name="text">
+      <string />
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QTableWidget" name="tablo" />
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="altDuzen">
+     <item>
+      <widget class="QLabel" name="hata_etiketi">
+       <property name="styleSheet">
+        <string notr="true">color: red;</string>
+       </property>
+       <property name="text">
+        <string />
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="altBosluk">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="guncelle_dugmesi">
+       <property name="text">
+        <string>Seçileni Güncelle</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="sil_dugmesi">
+       <property name="text">
+        <string>Seçileni Sil</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="kapat_dugmesi">
+       <property name="text">
+        <string>Kapat</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources />
+ <connections />
+</ui>

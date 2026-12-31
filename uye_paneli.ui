@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>UyePaneli</class>
+ <widget class="QWidget" name="UyePaneli">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>900</width>
+    <height>560</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>GymDesk - Üye Paneli</string>
+  </property>
+  <layout class="QVBoxLayout" name="anaDuzen">
+   <item>
+    <layout class="QHBoxLayout" name="ustDuzen">
+     <item>
+      <widget class="QLabel" name="baslik_etiketi">
+       <property name="styleSheet">
+        <string notr="true">font-size: 22px; font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>Hoş Geldiniz</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="ustBosluk">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="cikis_dugmesi">
+       <property name="text">
+        <string>Çıkış</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="bilgiDuzen">
+     <item>
+      <widget class="QLabel" name="paket_etiketi">
+       <property name="styleSheet">
+        <string notr="true">font-size: 16px;</string>
+       </property>
+       <property name="text">
+        <string>Mevcut Paket:</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="bilgiBosluk1">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QLabel" name="bitis_etiketi">
+       <property name="styleSheet">
+        <string notr="true">font-size: 16px;</string>
+       </property>
+       <property name="text">
+        <string>Bitiş Tarihi:</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="bilgiBosluk2">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QLabel" name="kalan_etiketi">
+       <property name="styleSheet">
+        <string notr="true">font-size: 16px; font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>Kalan Üyelik Süreniz:</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QLabel" name="program_basligi">
+     <property name="styleSheet">
+      <string notr="true">font-size: 18px; font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>Haftalık Programınız</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QWidget" name="program_kapsayici" native="true"/>
+   </item>
+   <item>
+    <spacer name="altBosluk">
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>40</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

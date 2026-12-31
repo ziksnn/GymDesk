@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+ <class>AdminPaneli</class>
+ <widget class="QWidget" name="AdminPaneli">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>920</width>
+    <height>540</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>GymDesk - Admin Paneli</string>
+  </property>
+  <layout class="QVBoxLayout" name="anaDuzen">
+   <item>
+    <layout class="QHBoxLayout" name="ustDuzen">
+     <item>
+      <widget class="QLabel" name="baslik_etiketi">
+       <property name="styleSheet">
+        <string notr="true">font-size: 20px; font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>ADMİN PANELİ</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="ustBosluk">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="istatistik_dugmesi">
+       <property name="text">
+        <string>İstatistikler</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="yeni_dugmesi">
+       <property name="text">
+        <string>Yeni Üye+</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="cikis_dugmesi">
+       <property name="text">
+        <string>Çıkış</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="aramaDuzen" stretch="3,1">
+     <item>
+      <widget class="QLineEdit" name="arama_kutusu">
+       <property name="placeholderText">
+        <string>İsim veya telefon ara...</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QComboBox" name="filtre_kutusu" />
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QTableWidget" name="tablo" />
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="altDuzen">
+     <item>
+      <widget class="QLabel" name="ozet_etiketi">
+       <property name="text">
+        <string />
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="altBosluk">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="program_dugmesi">
+       <property name="text">
+        <string>Program Yaz</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="duzenle_dugmesi">
+       <property name="text">
+        <string>Düzenle</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="sil_dugmesi">
+       <property name="text">
+        <string>Sil</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources />
+ <connections />
+</ui>
